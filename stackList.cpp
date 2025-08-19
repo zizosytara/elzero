@@ -1,13 +1,4 @@
 #include<iostream>
-#include<stack>
-#include<queue>
-#include<array>
-#include<vector>
-#include<list>
-#include<deque>
-#include<map>
-#include<set>
-#include<algorithm>
 using namespace std;
 class Heap{
     protected:
