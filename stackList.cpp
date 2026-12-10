@@ -2,9 +2,9 @@
 using namespace std;
 class Heap{
     protected:
-       struct Node{
-             int data;
-             Node* link;
+    struct Node{
+        int data;
+        Node* link;
        };
        Node* head;
 
